@@ -69,6 +69,7 @@
 
 <details>
 <summary>More Projects</summary>
+<br>
 
 <p align="center">
   <a href="https://github.com/rbgus4560/access-control-system"><img src="assets/projects/access-control-card.svg" width="48%" alt="얼굴 인식 기반 출입 통제 시스템"></a>
