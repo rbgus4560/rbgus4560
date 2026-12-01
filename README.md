@@ -76,17 +76,6 @@
   <a href="https://github.com/rbgus4560/pc-parts-crawler-service"><img src="assets/projects/pc-parts-card.svg" width="48%" alt="PC 부품 데이터 통합 검색"></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/rbgus4560/MediLog"><img src="assets/projects/hospital-ocr-card.svg" width="48%" alt="MediLog"></a>
-  <a href="https://github.com/rbgus4560/project01_Safety-AI-Monitoring-Service"><img src="assets/projects/comming-soon.png" width="48%" alt="산업안전 AI 모니터링"></a>
-</p>
-
-<p align="center"><a href="https://github.com/rbgus4560/project01_Safety-AI-Monitoring-Service">산업안전 AI 모니터링 · 팀 프로젝트</a></p>
-
-<p align="center"><a href="https://github.com/rbgus4560/cnn-learning-experiments"><img src="assets/projects/comming-soon.png" width="48%" alt="CNN 이미지 분류 및 학습 조건 비교"></a></p>
-
-<p align="center"><a href="https://github.com/rbgus4560/cnn-learning-experiments">CNN 이미지 분류 및 학습 조건 비교</a></p>
-
 </details>
 
 ---
