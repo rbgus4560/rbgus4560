@@ -72,8 +72,8 @@
 <br>
 
 <p align="center">
-  <a href="https://github.com/rbgus4560/access-control-system"><img src="assets/projects/access-control-card.svg" width="48%" alt="얼굴 인식 기반 출입 통제 시스템"></a>
-  <a href="https://github.com/rbgus4560/pc-parts-crawler-service"><img src="assets/projects/pc-parts-card.svg" width="48%" alt="PC 부품 데이터 통합 검색"></a>
+  <a href="https://github.com/rbgus4560/project05_GATECUE"><img src="assets/projects/access-control-card.svg" width="48%" alt="얼굴 인식 기반 출입 통제 시스템"></a>
+  <a href="https://github.com/rbgus4560/project03_SpecTrail"><img src="assets/projects/pc-parts-card.svg" width="48%" alt="PC 부품 데이터 통합 검색"></a>
 </p>
 
 </details>
