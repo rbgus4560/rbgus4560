@@ -57,25 +57,34 @@
 
 ## 02. 프로젝트 | Projects
 
-<table width="100%">
-  <tr>
-    <td width="50%" align="center"><br><br>Comming soon<br><br><br></td>
-    <td width="50%" align="center"><br><br>Comming soon<br><br><br></td>
-  </tr>
-  <tr>
-    <td width="50%" align="center"><br><br>Comming soon<br><br><br></td>
-    <td width="50%" align="center"><br><br>Comming soon<br><br><br></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/projects/comming-soon.png" width="48%" alt="Comming soon">
+  <img src="assets/projects/comming-soon.png" width="48%" alt="Comming soon">
+</p>
+
+<p align="center">
+  <img src="assets/projects/comming-soon.png" width="48%" alt="Comming soon">
+  <img src="assets/projects/comming-soon.png" width="48%" alt="Comming soon">
+</p>
 
 <details>
 <summary>More Projects</summary>
 
-- [얼굴 인식 기반 출입 통제 시스템](https://github.com/rbgus4560/access-control-system)
-- [PC 부품 데이터 통합 검색](https://github.com/rbgus4560/pc-parts-crawler-service)
-- [MediLog · 병원 영수증 OCR 기록·일정 관리](https://github.com/rbgus4560/MediLog)
-- [산업안전 AI 모니터링 · 팀 프로젝트](https://github.com/rbgus4560/project01_Safety-AI-Monitoring-Service)
-- [CNN 이미지 분류 및 학습 조건 비교](https://github.com/rbgus4560/cnn-learning-experiments)
+<p align="center">
+  <a href="https://github.com/rbgus4560/access-control-system"><img src="assets/projects/access-control-card.svg" width="48%" alt="얼굴 인식 기반 출입 통제 시스템"></a>
+  <a href="https://github.com/rbgus4560/pc-parts-crawler-service"><img src="assets/projects/pc-parts-card.svg" width="48%" alt="PC 부품 데이터 통합 검색"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/rbgus4560/MediLog"><img src="assets/projects/hospital-ocr-card.svg" width="48%" alt="MediLog"></a>
+  <a href="https://github.com/rbgus4560/project01_Safety-AI-Monitoring-Service"><img src="assets/projects/comming-soon.png" width="48%" alt="산업안전 AI 모니터링"></a>
+</p>
+
+<p align="center"><a href="https://github.com/rbgus4560/project01_Safety-AI-Monitoring-Service">산업안전 AI 모니터링 · 팀 프로젝트</a></p>
+
+<p align="center"><a href="https://github.com/rbgus4560/cnn-learning-experiments"><img src="assets/projects/comming-soon.png" width="48%" alt="CNN 이미지 분류 및 학습 조건 비교"></a></p>
+
+<p align="center"><a href="https://github.com/rbgus4560/cnn-learning-experiments">CNN 이미지 분류 및 학습 조건 비교</a></p>
 
 </details>
 
