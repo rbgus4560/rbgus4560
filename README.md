@@ -57,13 +57,27 @@
 
 ## 02. 프로젝트 | Projects
 
-<p align="center">
-  <a href="https://github.com/rbgus4560/access-control-system"><img src="assets/projects/access-control-card.svg" width="32%" alt="얼굴 인식 기반 출입 통제 시스템. 얼굴 식별과 출입 권한 판정을 연동하고 WPF에서 실시간 영상과 기록을 확인합니다. 기술 C#, WPF, Python, OpenCV"></a>
-  <a href="https://github.com/rbgus4560/pc-parts-crawler-service"><img src="assets/projects/pc-parts-card.svg" width="32%" alt="PC 부품 데이터 통합 검색. 컴퓨존·다나와 상품을 수집하고 부품 검색과 가격 이력 조회를 제공합니다. 기술 Python, Selenium, Flask, PostgreSQL"></a>
-  <a href="https://github.com/rbgus4560/hospital-record-management-service"><img src="assets/projects/hospital-ocr-card.svg" width="32%" alt="병원 영수증 OCR 기록·일정 관리. 영수증 인식 결과를 검토하고 환자별 기록과 일정을 저장합니다. 기술 React, FastAPI, CLOVA OCR, PostgreSQL"></a>
-</p>
+<table width="100%">
+  <tr>
+    <td width="50%" align="center"><br><br>Comming soon<br><br><br></td>
+    <td width="50%" align="center"><br><br>Comming soon<br><br><br></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><br><br>Comming soon<br><br><br></td>
+    <td width="50%" align="center"><br><br>Comming soon<br><br><br></td>
+  </tr>
+</table>
 
-**팀 프로젝트** · [AI 안전 관제 시스템](https://github.com/rbgus4560/project01_Safety-AI-Monitoring-Service)
+<details>
+<summary>More Projects</summary>
+
+- [얼굴 인식 기반 출입 통제 시스템](https://github.com/rbgus4560/access-control-system)
+- [PC 부품 데이터 통합 검색](https://github.com/rbgus4560/pc-parts-crawler-service)
+- [MediLog · 병원 영수증 OCR 기록·일정 관리](https://github.com/rbgus4560/MediLog)
+- [산업안전 AI 모니터링 · 팀 프로젝트](https://github.com/rbgus4560/project01_Safety-AI-Monitoring-Service)
+- [CNN 이미지 분류 및 학습 조건 비교](https://github.com/rbgus4560/cnn-learning-experiments)
+
+</details>
 
 ---
 
