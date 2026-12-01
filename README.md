@@ -80,7 +80,34 @@
 
 ---
 
-## 03. 학습 및 실습 | Learning & Practice
+## 03. 미니 프로젝트 | Mini Projects
+
+<p align="center">
+  <img src="assets/projects/comming-soon.png" width="48%" alt="Comming soon">
+  <img src="assets/projects/comming-soon.png" width="48%" alt="Comming soon">
+</p>
+
+<p align="center">
+  <img src="assets/projects/comming-soon.png" width="48%" alt="Comming soon">
+  <img src="assets/projects/comming-soon.png" width="48%" alt="Comming soon">
+</p>
+
+<details>
+<summary>More Mini Projects</summary>
+<br>
+
+<p align="center">
+  <a href="https://github.com/rbgus4560/Docker_mini_project/tree/main/Docker_mini_project03-iris-pca-knn-classifier"><img src="assets/projects/mini-iris.jpg" width="48%" alt="Iris PCA-KNN 붓꽃 품종 분류"></a>
+  <a href="https://github.com/rbgus4560/Docker_mini_project02-comfyui-flask-image-generator"><img src="assets/projects/mini-comfyui.jpg" width="48%" alt="Flask · ComfyUI 이미지 생성"></a>
+</p>
+
+<p align="center"><a href="https://github.com/rbgus4560/Docker_mini_project/tree/main/Docker_mini_project03-iris-pca-knn-classifier">Iris PCA-KNN 붓꽃 품종 분류</a> · <a href="https://github.com/rbgus4560/Docker_mini_project02-comfyui-flask-image-generator">Flask · ComfyUI 이미지 생성</a></p>
+
+</details>
+
+---
+
+## 04. 학습 및 실습 | Learning & Practice
 
 | 분야 | 학습 기록·실습 코드 | 미니 프로젝트 |
 |---|---|---|
