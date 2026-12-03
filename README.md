@@ -104,22 +104,3 @@
 <p align="center"><a href="https://github.com/rbgus4560/Docker_mini_project/tree/main/Docker_mini_project03-iris-pca-knn-classifier">Iris PCA-KNN 붓꽃 품종 분류</a> · <a href="https://github.com/rbgus4560/Docker_mini_project02-comfyui-flask-image-generator">Flask · ComfyUI 이미지 생성</a></p>
 
 </details>
-
----
-
-## 04. 학습 및 실습 | Learning & Practice
-
-| 분야 | 학습 기록·실습 코드 | 미니 프로젝트 |
-|---|---|---|
-| Python | [Python 기초·객체지향](https://github.com/rbgus4560/Learning/tree/main/1.%20python) · CNN 이미지 분류 학습 조건 비교 (비공개) | — |
-| C / C++ | — | — |
-| Java / Spring Boot | Java 기초 · Spring MVC · JSP · DB 연동 실습 | — |
-| HTML / CSS / JavaScript | — | — |
-| React | — | — |
-| Linux | — | — |
-| Docker | — | [Iris PCA-KNN 붓꽃 품종 분류 웹앱](https://github.com/rbgus4560/Docker_mini_project/tree/main/Docker_mini_project03-iris-pca-knn-classifier) |
-| C# / .NET | C# 기초 · WinForms · WPF 실습 | — |
-| 자료구조 | [선형 자료구조·정렬·탐색·트리·그래프](https://github.com/rbgus4560/Learning/tree/main/2.%20%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0) | — |
-| SQL | [데이터 모델링·SQL 기본과 활용](https://github.com/rbgus4560/Learning/tree/main/3.%20SQL) | — |
-
-[볼링 점수판 실습 코드](https://github.com/rbgus4560/Learning/tree/main/Program/BowlingGameScoreboard)
