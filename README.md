@@ -57,19 +57,77 @@
 
 ## 02. 프로젝트 | Projects
 
-<p align="left">
-  <a href="https://github.com/rbgus4560/project01_Safety-AI-Monitoring-Service"><img src="assets/projects/01-safety-ai.png" width="48%" alt="산업안전 AI 모니터링"></a>
-  <a href="https://github.com/rbgus4560/project03_SpecTrail"><img src="assets/projects/03-spectrail.png" width="48%" alt="SpecTrail"></a>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/rbgus4560/project01_Safety-AI-Monitoring-Service"><img src="assets/projects/featured/safety-ai.jpg" width="100%" alt="Industrial Safety AI Monitoring 대표 화면"></a>
+      <h3><a href="https://github.com/rbgus4560/project01_Safety-AI-Monitoring-Service">Industrial Safety AI Monitoring</a></h3>
+      <p><sub>팀 프로젝트 · 미래내일일경험 기업 연계 · 2026.05–07</sub><br>카메라 영상에서 작업자의 안전모 착용 여부를 탐지하고, 미착용 이벤트를 서버에 기록해 관제 화면에 표시.</p>
+      <ul>
+        <li>영상 분석 → 서버 이벤트 기록 → 관제 화면 조회</li>
+        <li>담당 · 안전모 데이터 수집·라벨링·증강 및 YOLO26 모델 평가</li>
+      </ul>
+      <p><code>Python</code> <code>YOLO</code> <code>OpenCV</code> <code>FastAPI</code> <code>Flutter</code> <code>SQLite</code></p>
+      <p><a href="https://github.com/rbgus4560/project01_Safety-AI-Monitoring-Service">Repository →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/rbgus4560/project03_SpecTrail"><img src="assets/projects/featured/spectrail.jpg" width="100%" alt="SpecTrail 대표 화면"></a>
+      <h3><a href="https://github.com/rbgus4560/project03_SpecTrail">SpecTrail</a></h3>
+      <p><sub>개인 프로젝트 · 2주</sub><br>컴퓨존과 다나와의 PC 부품을 규격별로 정리해 검색하고 가격을 비교하는 웹 서비스.</p>
+      <ul>
+        <li>부품별 규격 정규화 및 판매처 가격·가격 이력 조회</li>
+        <li>CPU 소켓과 RAM 규격 기반 기본 호환 부품 조회</li>
+      </ul>
+      <p><code>Python</code> <code>BeautifulSoup</code> <code>Selenium</code> <code>Flask</code> <code>PostgreSQL</code></p>
+      <p><a href="https://github.com/rbgus4560/project03_SpecTrail">Repository →</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/rbgus4560/project04_MediLog"><img src="assets/projects/featured/medilog.jpg" width="100%" alt="MediLog 대표 화면"></a>
+      <h3><a href="https://github.com/rbgus4560/project04_MediLog">MediLog</a></h3>
+      <p><sub>병원 문서 OCR·일정 관리</sub><br>병원 문서를 OCR로 읽고, 검수한 결과를 진료·검사 일정과 기록으로 관리하는 서비스.</p>
+      <ul>
+        <li>OCR 추출 내용을 원본과 비교·수정 후 저장</li>
+        <li>병원 기록과 일정 조회, 보험 청구 준비 파일 관리</li>
+      </ul>
+      <p><code>React</code> <code>FastAPI</code> <code>PaddleOCR</code> <code>PostgreSQL</code> <code>Docker Compose</code></p>
+      <p><a href="https://github.com/rbgus4560/project04_MediLog">Repository →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/rbgus4560/project05_GATECUE"><img src="assets/projects/featured/gateque.jpg" width="100%" alt="GATEQUE 대표 화면"></a>
+      <h3><a href="https://github.com/rbgus4560/project05_GATECUE">GATEQUE</a></h3>
+      <p><sub>개인 프로젝트 · 2주</sub><br>직원 얼굴 등록·실시간 식별과 서버의 출입 권한 판정을 연결한 영상 관제 시스템.</p>
+      <ul>
+        <li>직원 얼굴 등록 → 실시간 식별 → 서버 최종 출입 판정</li>
+        <li>출입 이력 조회, 실시간 카메라 관제와 영상 녹화</li>
+      </ul>
+      <p><code>C#</code> <code>WPF</code> <code>Python</code> <code>ArcFace</code> <code>OpenCV</code> <code>PostgreSQL</code></p>
+      <p><a href="https://github.com/rbgus4560/project05_GATECUE">Repository →</a></p>
+    </td>
+  </tr>
+</table>
 
-<p align="left">
-  <a href="https://github.com/rbgus4560/project04_MediLog"><img src="assets/projects/04-medilog.png" width="48%" alt="MediLog"></a>
-  <a href="https://github.com/rbgus4560/project05_GATECUE"><img src="assets/projects/05-gateque.png" width="48%" alt="GATEQUE"></a>
-</p>
+<details>
+<summary>More Projects</summary>
 
-<p align="left">
-  <a href="https://github.com/rbgus4560/project02_CNN-Image-Classification"><img src="assets/projects/02-cnn.png" width="48%" alt="CNN 이미지 분류"></a>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/rbgus4560/project02_CNN-Image-Classification"><img src="assets/projects/featured/cnn.jpg" width="100%" alt="CNN 이미지 분류 대표 화면"></a>
+      <h3><a href="https://github.com/rbgus4560/project02_CNN-Image-Classification">CNN 이미지 분류</a></h3>
+      <p><sub>딥러닝 학습 실험</sub><br>Fashion-MNIST와 가구 이미지 분류에서 CNN 학습 조건별 결과를 비교한 프로젝트.</p>
+      <ul>
+        <li>Keras·PyTorch와 Adam·SGD 조합별 비교</li>
+        <li>가구 분류에서 Dropout·Spatial Dropout·FC64 구성별 실험</li>
+      </ul>
+      <p><code>Python</code> <code>Keras</code> <code>PyTorch</code> <code>scikit-learn</code></p>
+      <p><a href="https://github.com/rbgus4560/project02_CNN-Image-Classification">Repository →</a></p>
+    </td>
+  </tr>
+</table>
+
+</details>
 
 ---
 
