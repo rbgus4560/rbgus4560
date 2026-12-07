@@ -113,10 +113,10 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/rbgus4560/project02_CNN-Image-Classification"><img src="assets/projects/featured/cnn.jpg" width="100%" alt="CNN 이미지 분류 대표 화면"></a>
+    <td valign="top">
+      <a href="https://github.com/rbgus4560/project02_CNN-Image-Classification"><img src="assets/projects/featured/cnn.jpg" width="384" alt="CNN 이미지 분류 대표 화면"></a>
       <h3><a href="https://github.com/rbgus4560/project02_CNN-Image-Classification">CNN 이미지 분류</a></h3>
-      <p><sub>딥러닝 학습 실험</sub><br>Fashion-MNIST와 가구 이미지 분류에서 CNN 학습 조건별 결과를 비교한 프로젝트.</p>
+      <p><sub>딥러닝 학습 실험</sub><br>Fashion-MNIST와 가구 이미지 분류에서<br>CNN 학습 조건별 결과를 비교한 프로젝트.</p>
       <ul>
         <li>Keras·PyTorch와 Adam·SGD 조합별 비교</li>
         <li>가구 분류에서 Dropout·Spatial Dropout·FC64 구성별 실험</li>
