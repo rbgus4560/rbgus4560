@@ -57,26 +57,19 @@
 
 ## 02. 프로젝트 | Projects
 
-<p align="center">
-  <img src="assets/projects/comming-soon.png" width="48%" alt="Comming soon">
-  <img src="assets/projects/comming-soon.png" width="48%" alt="Comming soon">
+<p align="left">
+  <a href="https://github.com/rbgus4560/project01_Safety-AI-Monitoring-Service"><img src="assets/projects/01-safety-ai.png" width="48%" alt="산업안전 AI 모니터링"></a>
+  <a href="https://github.com/rbgus4560/project03_SpecTrail"><img src="assets/projects/03-spectrail.png" width="48%" alt="SpecTrail"></a>
 </p>
 
-<p align="center">
-  <img src="assets/projects/comming-soon.png" width="48%" alt="Comming soon">
-  <img src="assets/projects/comming-soon.png" width="48%" alt="Comming soon">
+<p align="left">
+  <a href="https://github.com/rbgus4560/project04_MediLog"><img src="assets/projects/04-medilog.png" width="48%" alt="MediLog"></a>
+  <a href="https://github.com/rbgus4560/project05_GATECUE"><img src="assets/projects/05-gateque.png" width="48%" alt="GATEQUE"></a>
 </p>
 
-<details>
-<summary>More Projects</summary>
-<br>
-
-<p align="center">
-  <a href="https://github.com/rbgus4560/project05_GATECUE"><img src="assets/projects/access-control-card.svg" width="48%" alt="얼굴 인식 기반 출입 통제 시스템"></a>
-  <a href="https://github.com/rbgus4560/project03_SpecTrail"><img src="assets/projects/pc-parts-card.svg" width="48%" alt="PC 부품 데이터 통합 검색"></a>
+<p align="left">
+  <a href="https://github.com/rbgus4560/project02_CNN-Image-Classification"><img src="assets/projects/02-cnn.png" width="48%" alt="CNN 이미지 분류"></a>
 </p>
-
-</details>
 
 ---
 
