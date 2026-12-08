@@ -61,7 +61,7 @@
   <tr>
     <td width="50%" valign="top">
       <p><a href="https://github.com/rbgus4560/project01_Safety-AI-Monitoring-Service"><img src="assets/projects/featured/safety-ai.jpg" width="100%" alt="Industrial Safety AI Monitoring 대표 화면"></a><br>
-      <strong><a href="https://github.com/rbgus4560/project01_Safety-AI-Monitoring-Service">Industrial Safety AI Monitoring</a></strong> <sub>팀 프로젝트 · 미래내일일경험 기업 연계 · 2026.05–07</sub><br>
+      <strong><a href="https://github.com/rbgus4560/project01_Safety-AI-Monitoring-Service">Industrial Safety AI Monitoring</a></strong> <sub>팀 프로젝트 · 기업 연계</sub><br>
       <code>Python</code> <code>YOLO</code> <code>OpenCV</code> <code>FastAPI</code> <code>Flutter</code> <code>SQLite</code><br>
       카메라 영상에서 작업자의 안전모 착용 여부를 탐지하고, 미착용 이벤트를 서버에 기록해 관제 화면에 표시.</p>
       <ul>
@@ -71,7 +71,7 @@
     </td>
     <td width="50%" valign="top">
       <p><a href="https://github.com/rbgus4560/project03_SpecTrail"><img src="assets/projects/featured/spectrail.jpg" width="100%" alt="SpecTrail 대표 화면"></a><br>
-      <strong><a href="https://github.com/rbgus4560/project03_SpecTrail">SpecTrail</a></strong> <sub>개인 프로젝트 · 2주</sub><br>
+      <strong><a href="https://github.com/rbgus4560/project03_SpecTrail">SpecTrail</a></strong> <sub>개인 프로젝트</sub><br>
       <code>Python</code> <code>BeautifulSoup</code> <code>Selenium</code> <code>Flask</code> <code>PostgreSQL</code><br>
       컴퓨존과 다나와의 PC 부품을 규격별로 정리해 검색하고 가격을 비교하는 웹 서비스.</p>
       <ul>
@@ -93,7 +93,7 @@
     </td>
     <td width="50%" valign="top">
       <p><a href="https://github.com/rbgus4560/project05_GATECUE"><img src="assets/projects/featured/gateque.jpg" width="100%" alt="GATEQUE 대표 화면"></a><br>
-      <strong><a href="https://github.com/rbgus4560/project05_GATECUE">GATEQUE</a></strong> <sub>개인 프로젝트 · 2주</sub><br>
+      <strong><a href="https://github.com/rbgus4560/project05_GATECUE">GATEQUE</a></strong> <sub>개인 프로젝트</sub><br>
       <code>C#</code> <code>WPF</code> <code>Python</code> <code>ArcFace</code> <code>OpenCV</code> <code>PostgreSQL</code><br>
       직원 얼굴 등록·실시간 식별과 서버의 출입 권한 판정을 연결한 영상 관제 시스템.</p>
       <ul>
