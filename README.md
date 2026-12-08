@@ -68,7 +68,6 @@
         <li>담당 · 안전모 데이터 수집·라벨링·증강 및 YOLO26 모델 평가</li>
       </ul>
       <p><code>Python</code> <code>YOLO</code> <code>OpenCV</code> <code>FastAPI</code> <code>Flutter</code> <code>SQLite</code></p>
-      <p><a href="https://github.com/rbgus4560/project01_Safety-AI-Monitoring-Service">Repository →</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/rbgus4560/project03_SpecTrail"><img src="assets/projects/featured/spectrail.jpg" width="100%" alt="SpecTrail 대표 화면"></a>
@@ -79,7 +78,6 @@
         <li>CPU 소켓과 RAM 규격 기반 기본 호환 부품 조회</li>
       </ul>
       <p><code>Python</code> <code>BeautifulSoup</code> <code>Selenium</code> <code>Flask</code> <code>PostgreSQL</code></p>
-      <p><a href="https://github.com/rbgus4560/project03_SpecTrail">Repository →</a></p>
     </td>
   </tr>
   <tr>
@@ -92,7 +90,6 @@
         <li>병원 기록과 일정 조회, 보험 청구 준비 파일 관리</li>
       </ul>
       <p><code>React</code> <code>FastAPI</code> <code>PaddleOCR</code> <code>PostgreSQL</code> <code>Docker Compose</code></p>
-      <p><a href="https://github.com/rbgus4560/project04_MediLog">Repository →</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/rbgus4560/project05_GATECUE"><img src="assets/projects/featured/gateque.jpg" width="100%" alt="GATEQUE 대표 화면"></a>
@@ -103,7 +100,6 @@
         <li>출입 이력 조회, 실시간 카메라 관제와 영상 녹화</li>
       </ul>
       <p><code>C#</code> <code>WPF</code> <code>Python</code> <code>ArcFace</code> <code>OpenCV</code> <code>PostgreSQL</code></p>
-      <p><a href="https://github.com/rbgus4560/project05_GATECUE">Repository →</a></p>
     </td>
   </tr>
 </table>
@@ -122,7 +118,6 @@
         <li>가구 분류에서 Dropout·Spatial Dropout·FC64 구성별 실험</li>
       </ul>
       <p><code>Python</code> <code>Keras</code> <code>PyTorch</code> <code>scikit-learn</code></p>
-      <p><a href="https://github.com/rbgus4560/project02_CNN-Image-Classification">Repository →</a></p>
     </td>
   </tr>
 </table>
