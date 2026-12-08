@@ -1,3 +1,5 @@
+<br>
+
 <h1 align="center">고규현 | AI 소프트웨어 개발자</h1>
 
 <p align="center">Computer Vision · Machine Learning · Application Development</p>
