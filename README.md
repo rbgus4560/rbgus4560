@@ -86,7 +86,7 @@
   <tr>
     <td width="50%" valign="top">
       <p><a href="https://github.com/rbgus4560/project04_MediLog"><img src="assets/projects/featured/medilog.jpg" width="100%" alt="MediLog 대표 화면"></a><br>
-      <strong><a href="https://github.com/rbgus4560/project04_MediLog">MediLog</a></strong>&ensp;&ensp;<sub>병원 문서 OCR·일정 관리</sub></p>
+      <strong><a href="https://github.com/rbgus4560/project04_MediLog">MediLog</a></strong>&ensp;&ensp;<sub>개인 프로젝트</sub></p>
       <p><code>React</code> <code>FastAPI</code> <code>PaddleOCR</code> <code>PostgreSQL</code> <code>Docker Compose</code></p>
       <p><strong>병원 영수증 OCR 기반 진료·검사 일정 관리</strong></p>
       <ul>
@@ -116,7 +116,7 @@
   <tr>
     <td valign="top">
       <p><a href="https://github.com/rbgus4560/project02_CNN-Image-Classification"><img src="assets/projects/featured/cnn.jpg" width="384" alt="CNN 이미지 분류 대표 화면"></a><br>
-      <strong><a href="https://github.com/rbgus4560/project02_CNN-Image-Classification">CNN 이미지 분류</a></strong>&ensp;&ensp;<sub>딥러닝 학습 실험</sub></p>
+      <strong><a href="https://github.com/rbgus4560/project02_CNN-Image-Classification">CNN 이미지 분류</a></strong>&ensp;&ensp;<sub>개인 프로젝트</sub></p>
       <p><code>Python</code> <code>Keras</code> <code>PyTorch</code> <code>scikit-learn</code></p>
       <p><strong>CNN 이미지 분류 모델 구현·학습 조건 비교</strong></p>
       <ul>
