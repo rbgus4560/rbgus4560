@@ -6,15 +6,9 @@
 
 </div>
 
-## 01. Tech Stack
+## Tech Stack
 
 <table>
-  <thead>
-    <tr>
-      <th align="left">Category</th>
-      <th align="left">Technologies</th>
-    </tr>
-  </thead>
   <tbody>
     <tr>
       <th scope="row" align="left">Languages</th>
@@ -57,7 +51,7 @@
 
 ---
 
-## 02. 프로젝트 | Projects
+## Projects
 
 <table>
   <tr>
@@ -134,7 +128,7 @@
 
 ---
 
-## 03. 미니 프로젝트 | Mini Projects
+## Mini Projects
 
 <p align="center">
   <img src="assets/projects/comming-soon.png" width="48%" alt="Comming soon">
