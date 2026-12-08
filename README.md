@@ -63,7 +63,7 @@
       <p><a href="https://github.com/rbgus4560/project01_Safety-AI-Monitoring-Service"><img src="assets/projects/featured/safety-ai.jpg" width="100%" alt="Industrial Safety AI Monitoring 대표 화면"></a><br>
       <strong><a href="https://github.com/rbgus4560/project01_Safety-AI-Monitoring-Service">Industrial Safety AI Monitoring</a></strong>&ensp;&ensp;<sub>팀 프로젝트 · 기업 연계</sub></p>
       <p><code>Python</code> <code>YOLO</code> <code>OpenCV</code> <code>FastAPI</code> <code>Flutter</code> <code>SQLite</code></p>
-      <p>CCTV 영상에서 안전모 착용 여부 탐지<br>미착용 이벤트를 서버에 기록하고 관제 화면에 표시</p>
+      <p><strong>CCTV 기반 안전모 탐지·위험 이벤트 관제</strong></p>
       <ul>
         <li>영상 분석 → 서버 이벤트 기록 → 관제 화면 조회</li>
         <li>담당 · 안전모 데이터 수집·라벨링·증강 및 YOLO26 모델 평가</li>
@@ -73,7 +73,7 @@
       <p><a href="https://github.com/rbgus4560/project03_SpecTrail"><img src="assets/projects/featured/spectrail.jpg" width="100%" alt="SpecTrail 대표 화면"></a><br>
       <strong><a href="https://github.com/rbgus4560/project03_SpecTrail">SpecTrail</a></strong>&ensp;&ensp;<sub>개인 프로젝트</sub></p>
       <p><code>Python</code> <code>BeautifulSoup</code> <code>Selenium</code> <code>Flask</code> <code>PostgreSQL</code></p>
-      <p>컴퓨존과 다나와의 PC 부품을 규격별로 정리해 검색하고 가격을 비교하는 웹 서비스.</p>
+      <p><strong>PC 부품 통합 검색·판매처 가격 비교</strong></p>
       <ul>
         <li>부품별 규격 정규화 및 판매처 가격·가격 이력 조회</li>
         <li>CPU 소켓과 RAM 규격 기반 기본 호환 부품 조회</li>
@@ -85,7 +85,7 @@
       <p><a href="https://github.com/rbgus4560/project04_MediLog"><img src="assets/projects/featured/medilog.jpg" width="100%" alt="MediLog 대표 화면"></a><br>
       <strong><a href="https://github.com/rbgus4560/project04_MediLog">MediLog</a></strong>&ensp;&ensp;<sub>병원 문서 OCR·일정 관리</sub></p>
       <p><code>React</code> <code>FastAPI</code> <code>PaddleOCR</code> <code>PostgreSQL</code> <code>Docker Compose</code></p>
-      <p>병원 문서를 OCR로 읽고, 검수한 결과를 진료·검사 일정과 기록으로 관리하는 서비스.</p>
+      <p><strong>병원 영수증 OCR 기반 진료·검사 일정 관리</strong></p>
       <ul>
         <li>OCR 추출 내용을 원본과 비교·수정 후 저장</li>
         <li>병원 기록과 일정 조회, 보험 청구 준비 파일 관리</li>
@@ -95,7 +95,7 @@
       <p><a href="https://github.com/rbgus4560/project05_GATECUE"><img src="assets/projects/featured/gateque.jpg" width="100%" alt="GATEQUE 대표 화면"></a><br>
       <strong><a href="https://github.com/rbgus4560/project05_GATECUE">GATEQUE</a></strong>&ensp;&ensp;<sub>개인 프로젝트</sub></p>
       <p><code>C#</code> <code>WPF</code> <code>Python</code> <code>ArcFace</code> <code>OpenCV</code> <code>PostgreSQL</code></p>
-      <p>직원 얼굴 등록·실시간 식별과 서버의 출입 권한 판정을 연결한 영상 관제 시스템.</p>
+      <p><strong>얼굴 인식 기반 출입 통제·실시간 영상 관제</strong></p>
       <ul>
         <li>직원 얼굴 등록 → 실시간 식별 → 서버 최종 출입 판정</li>
         <li>출입 이력 조회, 실시간 카메라 관제와 영상 녹화</li>
@@ -113,7 +113,7 @@
       <p><a href="https://github.com/rbgus4560/project02_CNN-Image-Classification"><img src="assets/projects/featured/cnn.jpg" width="384" alt="CNN 이미지 분류 대표 화면"></a><br>
       <strong><a href="https://github.com/rbgus4560/project02_CNN-Image-Classification">CNN 이미지 분류</a></strong>&ensp;&ensp;<sub>딥러닝 학습 실험</sub></p>
       <p><code>Python</code> <code>Keras</code> <code>PyTorch</code> <code>scikit-learn</code></p>
-      <p>Fashion-MNIST와 가구 이미지 분류에서<br>CNN 학습 조건별 결과를 비교한 프로젝트.</p>
+      <p><strong>CNN 이미지 분류 모델 구현·학습 조건 비교</strong></p>
       <ul>
         <li>Keras·PyTorch와 Adam·SGD 조합별 비교</li>
         <li>가구 분류에서 Dropout·Spatial Dropout·FC64 구성별 실험</li>
