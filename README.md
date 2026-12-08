@@ -65,8 +65,9 @@
       <p><code>Python</code> <code>YOLO</code> <code>OpenCV</code> <code>FastAPI</code> <code>Flutter</code> <code>SQLite</code></p>
       <p><strong>CCTV 기반 안전모 탐지·위험 이벤트 관제</strong></p>
       <ul>
-        <li>작업자·안전모 착용 여부 탐지 및 여러 카메라 실시간 관제</li>
-        <li>미착용·위험구역 이벤트 기록과 영상 클립 재생</li>
+        <li>안전모 착용 여부 탐지</li>
+        <li>여러 카메라 실시간 관제</li>
+        <li>위험 이벤트 기록·클립 재생</li>
       </ul>
       <p><sub>담당 · 안전모 데이터 수집·라벨링·증강, YOLO26 모델 평가</sub></p>
     </td>
@@ -76,8 +77,9 @@
       <p><code>Python</code> <code>BeautifulSoup</code> <code>Selenium</code> <code>Flask</code> <code>PostgreSQL</code></p>
       <p><strong>PC 부품 통합 검색·판매처 가격 비교</strong></p>
       <ul>
-        <li>컴퓨존·다나와 상품 수집, 규격별 검색·필터</li>
-        <li>판매처 가격·가격 이력 비교, 기본 호환 부품 조회</li>
+        <li>컴퓨존·다나와 상품 수집</li>
+        <li>부품 규격별 검색·필터</li>
+        <li>판매처 가격·가격 이력 비교</li>
       </ul>
     </td>
   </tr>
@@ -88,8 +90,9 @@
       <p><code>React</code> <code>FastAPI</code> <code>PaddleOCR</code> <code>PostgreSQL</code> <code>Docker Compose</code></p>
       <p><strong>병원 영수증 OCR 기반 진료·검사 일정 관리</strong></p>
       <ul>
-        <li>영수증에서 진료·검사 일정 추출, 원본 확인 후 저장</li>
-        <li>환자별 일정·기록 조회, 보험 청구용 PDF·ZIP 생성</li>
+        <li>영수증 OCR·일정 후보 검수</li>
+        <li>환자별 일정·병원 기록 관리</li>
+        <li>보험 청구용 PDF·ZIP 생성</li>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -98,8 +101,9 @@
       <p><code>C#</code> <code>WPF</code> <code>Python</code> <code>ArcFace</code> <code>OpenCV</code> <code>PostgreSQL</code></p>
       <p><strong>얼굴 인식 기반 출입 통제·실시간 영상 관제</strong></p>
       <ul>
-        <li>직원 얼굴 등록·식별, 서버에서 출입 허가·거부 판정</li>
-        <li>실시간 카메라 관제, 출입 이력·녹화 영상 조회</li>
+        <li>직원 얼굴 등록·식별</li>
+        <li>서버에서 출입 권한 판정</li>
+        <li>실시간 관제·출입 이력 조회</li>
       </ul>
     </td>
   </tr>
@@ -116,8 +120,9 @@
       <p><code>Python</code> <code>Keras</code> <code>PyTorch</code> <code>scikit-learn</code></p>
       <p><strong>CNN 이미지 분류 모델 구현·학습 조건 비교</strong></p>
       <ul>
-        <li>Fashion-MNIST·가구 이미지 분류 모델 학습·평가</li>
-        <li>프레임워크·옵티마이저·모델 구조별 20개 실험 비교</li>
+        <li>Fashion-MNIST·가구 분류 모델 학습</li>
+        <li>학습 조건별 20개 실험 비교</li>
+        <li>가구 모델의 검증 정확도 변동 분석</li>
       </ul>
     </td>
   </tr>
