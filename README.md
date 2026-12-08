@@ -63,7 +63,7 @@
       <p><a href="https://github.com/rbgus4560/project01_Safety-AI-Monitoring-Service"><img src="assets/projects/featured/safety-ai.jpg" width="100%" alt="Industrial Safety AI Monitoring 대표 화면"></a><br>
       <strong><a href="https://github.com/rbgus4560/project01_Safety-AI-Monitoring-Service">Industrial Safety AI Monitoring</a></strong>&ensp;&ensp;<sub>팀 프로젝트 · 기업 연계</sub></p>
       <p><code>Python</code> <code>YOLO</code> <code>OpenCV</code> <code>FastAPI</code> <code>Flutter</code> <code>SQLite</code></p>
-      <p>카메라 영상에서 작업자의 안전모 착용 여부를 탐지하고, 미착용 이벤트를 서버에 기록해 관제 화면에 표시.</p>
+      <p>CCTV 영상에서 안전모 착용 여부 탐지<br>미착용 이벤트를 서버에 기록하고 관제 화면에 표시</p>
       <ul>
         <li>영상 분석 → 서버 이벤트 기록 → 관제 화면 조회</li>
         <li>담당 · 안전모 데이터 수집·라벨링·증강 및 YOLO26 모델 평가</li>
