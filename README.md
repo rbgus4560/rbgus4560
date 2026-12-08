@@ -6,8 +6,6 @@
 
 </div>
 
----
-
 ## 01. Tech Stack
 
 <table>
