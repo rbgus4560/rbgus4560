@@ -1,6 +1,10 @@
-<h1 align="center">고규현 | AI 소프트웨어 개발자</h1>
+<div align="center">
 
-<p align="center">Computer Vision · Machine Learning · Application Development</p>
+<h1>고규현 | AI 소프트웨어 개발자</h1>
+
+<p>Computer Vision · Machine Learning · Application Development</p>
+
+</div>
 
 ---
 
